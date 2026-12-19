@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Інна — колорист у Варшаві</title>
+<meta name="claude:search" content="Односторінковий сайт майстра-колориста у Варшаві: блонд, Airtouch, мікромелірування і тотальний блонд. Відвідувачка дивиться роботи, обирає послугу і записується через Instagram Direct. Темний фон із рожевим акцентом, українська й польська мови. Схоже на лендинг салону краси чи сторінку запису до майстра.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf4f1,#120d11);--ink:light-dark(#1d1419,#f6ece8);--mute:light-dark(#6d5a62,#bba8b0);--card:light-dark(#ffffff,#1d151b);--line:light-dark(#ecdbe2,#33242e);--pink:#ff3f9a;--pinkd:#d61f78;--blond:#f1e4cf}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(28px,5vw,44px);margin-bottom:12px}
+h3{font-size:19px;font-weight:500}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.lead{color:var(--mute);max-width:60ch;font-size:17px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;margin-right:auto}
+.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--pink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--ink);font:600 14px Manrope;padding:8px 12px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--pink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;font:700 16px Manrope;text-decoration:none;border:2px solid var(--pink);cursor:pointer}
+.btn.p{background:var(--pink);color:#fff}.btn.p:hover{background:var(--pinkd);border-color:var(--pinkd)}
+.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:color-mix(in srgb,var(--pink) 14%,transparent)}
+.btn:focus-visible,.lang button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip:focus-within{outline:3px solid var(--pink);outline-offset:2px}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:520px){nav .btn{display:none}}
+/* hero */
+.hero{position:relative;color:#f6ece8;padding:0;background:#120d11;overflow:hidden}
+.hero .ph{position:absolute;top:0;bottom:0;right:0;width:60%;background:url(img/inna.jpg) 28% 38%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#120d11 0%,#120d11 40%,rgba(18,13,17,.55) 55%,rgba(18,13,17,0) 75%)}
+.hero .wrap{position:relative;z-index:2;display:flex;align-items:center;min-height:min(88vh,780px);padding-block:56px}
+.hero .wrap>div{max-width:560px}
+.hero h1{font-size:clamp(36px,6.4vw,64px)}
+.hero h1 span{color:var(--pink)}
+.hero .tag{display:inline-block;background:rgba(42,27,37,.85);color:var(--blond);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px;margin-bottom:18px}
+.hero p{color:#e3d3da;font-size:18px;max-width:46ch;margin:18px 0 26px}
+.hero .btn.o{color:#f6ece8;background:rgba(18,13,17,.35)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;color:#cdb9c2;font-size:15px}
+.facts b{color:var(--blond)}
+@media(max-width:820px){.hero .ph{width:100%;height:66svh;bottom:auto;background-position:30% 30%}.hero::before{background:linear-gradient(180deg,rgba(18,13,17,0) 0,rgba(18,13,17,0) 38svh,#120d11 66svh)}.hero .wrap{display:block;min-height:0;padding:56svh 20px 36px}}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.svc div{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc p{color:var(--mute);font-size:15px;margin:0;flex:1}
+.svc .price{font-weight:700;color:var(--pink);font-size:14px}
+/* gallery */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 0 8px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(72vw,290px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+/* steps */
+.band{background:var(--pink);color:#fff}
+.band .lead{color:#ffe3f0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:28px;counter-reset:s}
+.step{background:rgba(255,255,255,.12);border-radius:22px;padding:22px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--pinkd);font:700 18px Unbounded;margin-bottom:14px}
+.step h3{margin-bottom:6px}
+.step p{margin:0;color:#ffe3f0}
+/* training */
+.train .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.train img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px}
+.train ul{padding-left:20px;color:var(--mute);margin:0 0 22px}
+@media(max-width:820px){.train .wrap{grid-template-columns:minmax(0,1fr)}.train img{aspect-ratio:16/10}}
+/* form */
+.book{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:0}
+.book img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.anim{display:grid;place-items:center;aspect-ratio:1/1;max-height:340px;width:100%;border-radius:20px;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--pink) 22%,transparent),transparent 65%)}
+.anim svg{width:min(100%,300px);overflow:visible}
+.bub{animation:bob 3s ease-in-out infinite;transform-origin:115px 130px}
+.d{animation:dot 1.2s ease-in-out infinite}.d2{animation-delay:.15s}.d3{animation-delay:.3s}
+.hrt path{fill:var(--pink)}.hrt{opacity:0;animation:up 3.6s ease-in infinite}
+.h1{transform:translate(170px,70px)}.h2{transform:translate(55px,75px);animation-delay:1.2s}.h3{transform:translate(120px,60px);animation-delay:2.4s}
+.spk path{fill:var(--blond)}.s1{transform:translate(205px,60px);animation:tw 2s ease-in-out infinite}.s2{transform:translate(25px,170px);animation:tw 2s ease-in-out infinite 1s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+@keyframes dot{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-9px)}}
+@keyframes up{0%{opacity:0;translate:0 0;scale:.6}20%{opacity:1}100%{opacity:0;translate:0 -70px;scale:1.2}}
+@keyframes tw{50%{opacity:.2;scale:.6}}
+@media(prefers-reduced-motion:reduce){.anim *{animation:none!important}.hrt{opacity:1}}
+.need{margin:4px 0 24px;padding-left:22px;font-size:17px}.need li{margin:6px 0}
+@media(max-width:720px){.book{grid-template-columns:minmax(0,1fr)}.anim{max-height:240px}}
+.formbox{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,4vw,40px);margin-top:28px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.full{grid-column:1/-1}
+@media(max-width:640px){form{grid-template-columns:minmax(0,1fr)}}
+label,.lbl{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input[type=text],input[type=tel],select,textarea{width:100%;font:16px Manrope;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:48px}
+textarea{min-height:90px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}
+.chip input:checked+span{background:var(--pink);border-color:var(--pink);color:#fff}
+.drop{display:flex;align-items:center;gap:14px;border:2px dashed var(--line);border-radius:16px;padding:14px;min-height:96px;cursor:pointer;position:relative}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.drop .prev{display:flex;gap:6px;flex-wrap:wrap}
+.drop .prev img{width:60px;height:60px;object-fit:cover;border-radius:10px}
+.drop small{color:var(--mute)}
+.hint{color:var(--mute);font-size:14px}
+.err{color:var(--pinkd);font-weight:700;font-size:14px;min-height:20px}
+.done{display:none;text-align:center;padding:10px 0}
+.done.show{display:block}
+.tg{max-width:420px;margin:20px auto;text-align:left;background:light-dark(#e7f1fb,#17212b);color:light-dark(#1d1419,#e9eef3);border-radius:18px;padding:16px 18px;font-size:15px;white-space:pre-wrap;line-height:1.5}
+.tg .who{font-weight:700;color:#2a9df4;margin-bottom:6px}
+.demo{font-size:13px;color:var(--mute);margin-top:14px}
+footer{background:#120d11;color:#cdb9c2;padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between;align-items:center}
+footer a{color:#f6ece8}
+.fab{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 10px 30px rgba(255,63,154,.4)}
+@media(min-width:821px){.fab{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="img/ava.jpg" alt=""><span>gubeluuk.hair</span></a>
+  <div class="lang" role="group" aria-label="Мова / Język">
+    <button id="l-uk" aria-pressed="true">UA</button><button id="l-pl" aria-pressed="false">PL</button>
+  </div>
+  <a class="btn p" href="https://ig.me/m/gubeluuk.hair" target="_blank" rel="noopener" data-i="book">Записатись</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="ph" role="img" aria-label="Інна, майстер-колорист, у салоні"></div><div class="wrap">
+  <div>
+    <span class="tag" data-i="tag">Blonde Expert · Варшава</span>
+    <h1 data-i="h1">Світлий блонд і <span>м’які переходи</span> кольору</h1>
+    <p data-i="sub">Я Інна, майстер-колорист. Роблю Airtouch, мікромелірування і тотальний блонд. Надішліть фото свого волосся, і я скажу, що можна зробити, скільки це займе і скільки коштуватиме.</p>
+    <div class="cta">
+      <a class="btn p" href="https://ig.me/m/gubeluuk.hair" target="_blank" rel="noopener" data-i="cta1">Записатись у Direct</a>
+      <a class="btn o" href="#zapys" data-i="cta2">Як записатись</a>
+    </div>
+    <div class="facts"><span><b>Airtouch</b></span><span><b>Мікромелірування</b></span><span><b>Total Blonde</b></span></div>
+  </div>
+</div></header>
+
+<section id="posluhy"><div class="wrap">
+  <h2 data-i="svcT">Послуги</h2>
+  <p class="lead" data-i="svcL">Ціна залежить від довжини, густоти і того, що на волоссі зараз. Тому спершу коротка консультація по фото, а потім точна сума.</p>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="gal-head">
+    <div><h2 data-i="galT">Роботи</h2><p class="lead" data-i="galL" style="margin:0">Мої роботи. Більше в Instagram.</p></div>
+    <div class="arrows"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Далі">→</button></div>
+  </div>
+  <div class="gal" id="gal" tabindex="0"></div>
+  <div class="links">
+    <a class="btn o" href="https://www.instagram.com/gubeluuk.hair/" target="_blank" rel="noopener" data-i="ba">Більше робіт в Instagram</a>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-i="howT">Як проходить запис</h2>
+  <p class="lead" data-i="howL">Кілька повідомлень, і я одразу бачу, з чим працюватиму.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="zapys"><div class="wrap">
+  <div class="formbox book">
+    <div>
+      <h2 data-i="fT">Як записатись</h2>
+      <p class="lead" data-i="fL">Напишіть мені в Instagram Direct і одразу надішліть:</p>
+      <ol class="need" id="need"></ol>
+      <a class="btn p" href="https://ig.me/m/gubeluuk.hair" target="_blank" rel="noopener" data-i="fSend">Написати в Direct</a>
+      <p class="hint" data-i="fHint" style="margin-top:12px">Ціну й точний час назву після перегляду фото.</p>
+    </div>
+    <div class="anim" aria-hidden="true">
+      <svg viewBox="0 0 240 220">
+        <g class="hrt h1"><path d="M0 4c0-5 7-7 10-2 3-5 10-3 10 2 0 6-10 12-10 12S0 10 0 4z"/></g>
+        <g class="hrt h2"><path d="M0 4c0-5 7-7 10-2 3-5 10-3 10 2 0 6-10 12-10 12S0 10 0 4z"/></g>
+        <g class="hrt h3"><path d="M0 4c0-5 7-7 10-2 3-5 10-3 10 2 0 6-10 12-10 12S0 10 0 4z"/></g>
+        <g class="bub">
+          <path d="M40 70h150a24 24 0 0 1 24 24v50a24 24 0 0 1-24 24H96l-30 24 6-24H40a24 24 0 0 1-24-24V94a24 24 0 0 1 24-24z" fill="#ff3f9a"/>
+          <circle class="d d1" cx="80" cy="119" r="10" fill="#fff"/>
+          <circle class="d d2" cx="115" cy="119" r="10" fill="#fff"/>
+          <circle class="d d3" cx="150" cy="119" r="10" fill="#fff"/>
+        </g>
+        <g class="spk s1"><path d="M0-9L2-2 9 0 2 2 0 9-2 2-9 0-2-2z"/></g>
+        <g class="spk s2"><path d="M0-7L1.5-1.5 7 0 1.5 1.5 0 7-1.5 1.5-7 0-1.5-1.5z"/></g>
+      </svg>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong style="color:#f6ece8">Інна · gubeluuk.hair</strong><br><span data-i="foot">Майстер-колорист, Варшава. Точна адреса після підтвердження запису.</span></div>
+  <a href="https://www.instagram.com/gubeluuk.hair/" target="_blank" rel="noopener">Instagram @gubeluuk.hair</a>
+</div></footer>
+
+<a class="btn p fab" href="https://ig.me/m/gubeluuk.hair" target="_blank" rel="noopener" data-i="book">Записатись</a>
+
+<script>
+{
+const T={
+uk:{book:"Записатись",tag:"Blonde Expert · Варшава",h1:"Світлий блонд і <span>м’які переходи</span> кольору",sub:"Я Інна, майстер-колорист. Роблю Airtouch, мікромелірування і тотальний блонд. Надішліть фото свого волосся, і я скажу, що можна зробити, скільки це займе і скільки коштуватиме.",cta1:"Записатись у Direct",cta2:"Як записатись",svcT:"Послуги",svcL:"Ціна залежить від довжини, густоти і того, що на волоссі зараз. Тому спершу коротка консультація по фото, а потім точна сума.",galT:"Роботи",galL:"Мої роботи. Більше в Instagram.",ba:"Більше робіт в Instagram",howT:"Як проходить запис",howL:"Кілька повідомлень, і я одразу бачу, з чим працюватиму.",trT:"Навчання для майстрів",trL:"Індивідуальне навчання блонду: техніки освітлення, тонування і як уникати жовтизни та пошкоджень.",trB:"Залишити заявку на навчання",fT:"Як записатись",fL:"Напишіть мені в Instagram Direct і одразу надішліть:",fName:"Ім'я",fContact:"Телефон або нік",fWhere:"Куди відповісти",fSvc:"Що хочете зробити",fNow:"Фото волосся зараз",fPhoto:"Натисніть, щоб додати фото при денному світлі",fWant:"Бажаний результат",fPhoto2:"Фото-приклад з інтернету чи з моїх робіт",fBefore:"Чи фарбувались за останній рік?",fLen:"Довжина волосся",fDays:"Зручні дні",fNote:"Коментар",fSend:"Написати в Direct",need:["Фото волосся зараз, при денному світлі","Фото бажаного результату","Які дні вам зручні"],fHint:"Ціну й точний час назву після перегляду фото.",okT:"Дякуємо! Заявку надіслано",okL:"Ось так заявка прийде майстру в Telegram:",okB:"Нова заявка",demo:"Демо-версія: заявка поки нікуди не відправляється, ціни й тексти орієнтовні.",foot:"Майстер-колорист, Варшава. Точна адреса після підтвердження запису.",
+price:"Ціна після консультації",
+svc:[["Airtouch","М'який перехід від натурального кореня до світлих кінців, без чітких смуг. Відростає красиво 3-4 місяці.","p1"],["Мікромелірування","Дуже тонкі пасма по всій голові: природне освітлення, м'який перехід і акуратне відростання.","p7"],["Total Blonde","Рівний світлий блонд по всій довжині: від холодного перлинного до кремового.","p6"]],
+steps:[["Пишете в Direct","Надсилаєте фото волосся і приклад бажаного результату."],["Консультація","Дивлюся, що можна зробити, і називаю ціну та час."],["Дата","Обираєте день, я підтверджую і нагадую за добу."],["Результат","Після візиту поради з догляду і нагадування про оновлення."]],
+where:["Telegram","WhatsApp","Instagram","Дзвінок"],pick:["Airtouch","Мікромелірування","Total Blonde","Корекція кольору","Не знаю, порадьте"],
+before:["Ні, натуральне","Так, фарба","Так, освітлення","Так, хна/басма"],len:["До плечей","До лопаток","Нижче лопаток","Дуже довге"],days:["Пн","Вт","Ср","Чт","Пт","Сб","Нд"],
+eName:"Вкажіть ім'я і контакт, щоб я могла відповісти.",eSvc:"Оберіть хоча б одну послугу.",
+tg:{n:"Нова заявка",name:"Ім'я",c:"Контакт",w:"Відповісти в",s:"Послуга",b:"Фарбування",l:"Довжина",d:"Дні",p:"Фото",now:"зараз",want:"бажане",note:"Коментар",none:"—"}},
+pl:{book:"Umów się",tag:"Blonde Expert · Warszawa",h1:'Jasny blond i <span>miękkie przejścia</span> koloru',sub:"Jestem Inna, mistrzyni koloryzacji. Robię Airtouch, mikro-baleyage pasemka i total blonde. Wyślij zdjęcie swoich włosów, a powiem, co da się zrobić, ile to potrwa i ile będzie kosztować.",cta1:"Umów się na Direct",cta2:"Jak się umówić",svcT:"Usługi",svcL:"Cena zależy od długości, gęstości i tego, co jest teraz na włosach. Dlatego najpierw krótka konsultacja po zdjęciu, potem dokładna kwota.",galT:"Prace",galL:"Moje prace. Więcej na Instagramie.",ba:"Więcej prac na Instagramie",howT:"Jak wygląda zapis",howL:"Kilka wiadomości i od razu widzę, z czym będę pracować.",trT:"Szkolenia dla stylistek",trL:"Indywidualne szkolenie z blondu: techniki rozjaśniania, tonowanie i jak unikać żółtych tonów i zniszczeń.",trB:"Zgłoś się na szkolenie",fT:"Jak się umówić",fL:"Napisz do mnie na Instagram Direct i od razu wyślij:",fName:"Imię",fContact:"Telefon lub nick",fWhere:"Gdzie odpowiedzieć",fSvc:"Co chcesz zrobić",fNow:"Zdjęcie włosów teraz",fPhoto:"Kliknij, aby dodać zdjęcie w świetle dziennym",fWant:"Wymarzony efekt",fPhoto2:"Zdjęcie-przykład z internetu lub z moich prac",fBefore:"Czy farbowałaś włosy w ostatnim roku?",fLen:"Długość włosów",fDays:"Pasujące dni",fNote:"Komentarz",fSend:"Napisz na Direct",need:["Zdjęcie włosów teraz, w świetle dziennym","Zdjęcie wymarzonego efektu","Jakie dni ci pasują"],fHint:"Cenę i dokładny czas podam po obejrzeniu zdjęć.",okT:"Dziękujemy! Zgłoszenie wysłane",okL:"Tak zgłoszenie przyjdzie do stylistki na Telegramie:",okB:"Nowe zgłoszenie",demo:"Wersja demo: zgłoszenie na razie nigdzie nie jest wysyłane, ceny i teksty są orientacyjne.",foot:"Mistrzyni koloryzacji, Warszawa. Dokładny adres po potwierdzeniu wizyty.",
+price:"Cena po konsultacji",
+svc:[["Airtouch","Miękkie przejście od naturalnego odrostu do jasnych końców, bez wyraźnych pasm. Ładnie odrasta 3-4 miesiące.","p1"],["Mikropasemka","Bardzo cienkie pasemka na całej głowie: naturalne rozjaśnienie, miękkie przejście i estetyczny odrost.","p7"],["Total Blonde","Równy jasny blond na całej długości: od chłodnego perłowego po kremowy.","p6"]],
+steps:[["Piszesz na Direct","Wysyłasz zdjęcie włosów i przykład efektu, który chcesz."],["Konsultacja","Oceniam, co da się zrobić, i podaję cenę oraz czas."],["Termin","Wybierasz dzień, ja potwierdzam i przypominam dzień wcześniej."],["Efekt","Po wizycie porady pielęgnacyjne i przypomnienie o odświeżeniu."]],
+where:["Telegram","WhatsApp","Instagram","Telefon"],pick:["Airtouch","Mikropasemka","Total Blonde","Korekta koloru","Nie wiem, doradź"],
+before:["Nie, naturalne","Tak, farba","Tak, rozjaśnianie","Tak, henna"],len:["Do ramion","Do łopatek","Poniżej łopatek","Bardzo długie"],days:["Pn","Wt","Śr","Cz","Pt","So","Nd"],
+eName:"Podaj imię i kontakt, żebym mogła odpowiedzieć.",eSvc:"Wybierz co najmniej jedną usługę.",
+tg:{n:"Nowe zgłoszenie",name:"Imię",c:"Kontakt",w:"Odpowiedzieć w",s:"Usługa",b:"Koloryzacja",l:"Długość",d:"Dni",p:"Zdjęcia",now:"teraz",want:"cel",note:"Komentarz",none:"—"}}};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='uk';
+try{const s=localStorage.getItem('lang');if(s==='pl'||s==='uk')L=s;else if((navigator.language||'').startsWith('pl'))L='pl'}catch(e){}
+const chips=(id,arr,type,name)=>{const old=[...$(id).querySelectorAll('input')].map(x=>x.checked);$(id).innerHTML=arr.map((t,i)=>`<label class="chip"><input type="${type}" name="${name}" id="${name}${i}" value="${esc(t)}"${old[i]?' checked':''}><span>${esc(t)}</span></label>`).join('')};
+const opts=(id,arr)=>{const k=$(id).selectedIndex;$(id).innerHTML='<option value="">—</option>'+arr.map(t=>`<option>${esc(t)}</option>`).join('');$(id).selectedIndex=Math.max(0,k)};
+function render(){
+  const t=T[L];document.documentElement.lang=L==='uk'?'uk':'pl';
+  document.querySelectorAll('[data-i]').forEach(e=>{const v=t[e.dataset.i];if(v!=null)e.innerHTML=v});
+  $('svc').innerHTML=t.svc.map(s=>`<article class="svc"><img src="img/${s[2]}.jpg" alt="${esc(s[0])}" loading="lazy"><div><h3>${s[0]}</h3><p>${s[1]}</p><span class="price">${t.price}</span></div></article>`).join('');
+  $('steps').innerHTML=t.steps.map((s,i)=>`<div class="step"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+    $('need').innerHTML=t.need.map(x=>`<li>${x}</li>`).join('');
+  $('l-uk').setAttribute('aria-pressed',L==='uk');$('l-pl').setAttribute('aria-pressed',L==='pl');
+}
+const setL=l=>{L=l;try{localStorage.setItem('lang',l)}catch(e){}render()};
+$('l-uk').addEventListener('click',()=>setL('uk'));$('l-pl').addEventListener('click',()=>setL('pl'));
+$('gal').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(n=>`<figure><img src="img/p${n}.jpg" alt="" loading="lazy"></figure>`).join('');
+const step=d=>{const g=$('gal'),w=g.firstElementChild.getBoundingClientRect().width+14;g.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+$('gal').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+render();
+}
+</script>
+</body>
+</html>
